@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="785" viewBox="0 0 900 785" role="img" aria-labelledby="title desc">
+<title id="title">Recall by breed on 718 validation images</title>
+<desc id="desc">Bars show the fraction of images correctly classified for each true breed. Each row gives the correct count and sample size.</desc>
+<rect width="900" height="785" fill="#f8fafc" rx="16"/>
+<g font-family="Segoe UI, sans-serif" fill="#162d42">
+<text x="32" y="45" font-size="28" font-weight="700" fill="#162d42" text-anchor="start">Recall by breed</text>
+<text x="32" y="74" font-size="17" font-weight="400" fill="#49657a" text-anchor="start">Reconstructed validation split  /  718 images</text>
+<text x="864" y="44" font-size="27" font-weight="700" fill="#006859" text-anchor="end">80.22%</text>
+<text x="864" y="73" font-size="16" font-weight="400" fill="#49657a" text-anchor="end">Overall top-1 accuracy</text>
+<text x="270" y="118" font-size="14" font-weight="500" fill="#49657a" text-anchor="middle">0%</text>
+<path d="M270 130 V745" stroke="#d7e4ec"/>
+<text x="380" y="118" font-size="14" font-weight="500" fill="#49657a" text-anchor="middle">25%</text>
+<path d="M380 130 V745" stroke="#d7e4ec"/>
+<text x="490" y="118" font-size="14" font-weight="500" fill="#49657a" text-anchor="middle">50%</text>
+<path d="M490 130 V745" stroke="#d7e4ec"/>
+<text x="600" y="118" font-size="14" font-weight="500" fill="#49657a" text-anchor="middle">75%</text>
+<path d="M600 130 V745" stroke="#d7e4ec"/>
+<text x="710" y="118" font-size="14" font-weight="500" fill="#49657a" text-anchor="middle">100%</text>
+<path d="M710 130 V745" stroke="#d7e4ec"/>
+<text x="32" y="118" font-size="15" font-weight="600" fill="#162d42" text-anchor="start">Actual breed</text>
+<text x="864" y="118" font-size="15" font-weight="600" fill="#49657a" text-anchor="end">Correct / total</text>
+<text x="32" y="154.0" font-size="16" font-weight="500" fill="#162d42" text-anchor="start">Maltese Dog</text>
+<rect x="270" y="142.0" width="440" height="14" rx="4" fill="#e3ecf1"/><rect x="270" y="142.0" width="440.00" height="14" rx="4" fill="#087e75"/>
+<text x="864" y="154.0" font-size="16" font-weight="500" fill="#345169" text-anchor="end">50 / 50</text>
+<text x="32" y="184.5" font-size="16" font-weight="500" fill="#162d42" text-anchor="start">Afghan Hound</text>
+<rect x="270" y="172.5" width="440" height="14" rx="4" fill="#e3ecf1"/><rect x="270" y="172.5" width="440.00" height="14" rx="4" fill="#087e75"/>
+<text x="864" y="184.5" font-size="16" font-weight="500" fill="#345169" text-anchor="end">47 / 47</text>
+<text x="32" y="215.0" font-size="16" font-weight="500" fill="#162d42" text-anchor="start">Beagle</text>
+<rect x="270" y="203.0" width="440" height="14" rx="4" fill="#e3ecf1"/><rect x="270" y="203.0" width="417.44" height="14" rx="4" fill="#087e75"/>
+<text x="864" y="215.0" font-size="16" font-weight="500" fill="#345169" text-anchor="end">37 / 39</text>
+<text x="32" y="245.5" font-size="16" font-weight="500" fill="#162d42" text-anchor="start">Chihuahua</text>
+<rect x="270" y="233.5" width="440" height="14" rx="4" fill="#e3ecf1"/><rect x="270" y="233.5" width="410.67" height="14" rx="4" fill="#087e75"/>
+<text x="864" y="245.5" font-size="16" font-weight="500" fill="#345169" text-anchor="end">28 / 30</text>
+<text x="32" y="276.0" font-size="16" font-weight="500" fill="#162d42" text-anchor="start">Borzoi</text>
+<rect x="270" y="264.0" width="440" height="14" rx="4" fill="#e3ecf1"/><rect x="270" y="264.0" width="410.67" height="14" rx="4" fill="#087e75"/>
+<text x="864" y="276.0" font-size="16" font-weight="500" fill="#345169" text-anchor="end">28 / 30</text>
+<text x="32" y="306.5" font-size="16" font-weight="500" fill="#162d42" text-anchor="start">Bloodhound</text>
+<rect x="270" y="294.5" width="440" height="14" rx="4" fill="#e3ecf1"/><rect x="270" y="294.5" width="404.32" height="14" rx="4" fill="#087e75"/>
+<text x="864" y="306.5" font-size="16" font-weight="500" fill="#345169" text-anchor="end">34 / 37</text>
+<text x="32" y="337.0" font-size="16" font-weight="500" fill="#162d42" text-anchor="start">Papillon</text>
+<rect x="270" y="325.0" width="440" height="14" rx="4" fill="#e3ecf1"/><rect x="270" y="325.0" width="394.87" height="14" rx="4" fill="#087e75"/>
+<text x="864" y="337.0" font-size="16" font-weight="500" fill="#345169" text-anchor="end">35 / 39</text>
+<text x="32" y="367.5" font-size="16" font-weight="500" fill="#162d42" text-anchor="start">Pekinese</text>
+<rect x="270" y="355.5" width="440" height="14" rx="4" fill="#e3ecf1"/><rect x="270" y="355.5" width="394.48" height="14" rx="4" fill="#087e75"/>
+<text x="864" y="367.5" font-size="16" font-weight="500" fill="#345169" text-anchor="end">26 / 29</text>
+<text x="32" y="398.0" font-size="16" font-weight="500" fill="#162d42" text-anchor="start">Blenheim Spaniel</text>
+<rect x="270" y="386.0" width="440" height="14" rx="4" fill="#e3ecf1"/><rect x="270" y="386.0" width="392.43" height="14" rx="4" fill="#087e75"/>
+<text x="864" y="398.0" font-size="16" font-weight="500" fill="#345169" text-anchor="end">33 / 37</text>
+<text x="32" y="428.5" font-size="16" font-weight="500" fill="#162d42" text-anchor="start">Bluetick</text>
+<rect x="270" y="416.5" width="440" height="14" rx="4" fill="#e3ecf1"/><rect x="270" y="416.5" width="388.24" height="14" rx="4" fill="#087e75"/>
+<text x="864" y="428.5" font-size="16" font-weight="500" fill="#345169" text-anchor="end">30 / 34</text>
+<text x="32" y="459.0" font-size="16" font-weight="500" fill="#162d42" text-anchor="start">Black-And-Tan Coonhound</text>
+<rect x="270" y="447.0" width="440" height="14" rx="4" fill="#e3ecf1"/><rect x="270" y="447.0" width="354.84" height="14" rx="4" fill="#087e75"/>
+<text x="864" y="459.0" font-size="16" font-weight="500" fill="#345169" text-anchor="end">25 / 31</text>
+<text x="32" y="489.5" font-size="16" font-weight="500" fill="#162d42" text-anchor="start">Toy Terrier</text>
+<rect x="270" y="477.5" width="440" height="14" rx="4" fill="#e3ecf1"/><rect x="270" y="477.5" width="349.41" height="14" rx="4" fill="#087e75"/>
+<text x="864" y="489.5" font-size="16" font-weight="500" fill="#345169" text-anchor="end">27 / 34</text>
+<text x="32" y="520.0" font-size="16" font-weight="500" fill="#162d42" text-anchor="start">Japanese Spaniel</text>
+<rect x="270" y="508.0" width="440" height="14" rx="4" fill="#e3ecf1"/><rect x="270" y="508.0" width="344.86" height="14" rx="4" fill="#087e75"/>
+<text x="864" y="520.0" font-size="16" font-weight="500" fill="#345169" text-anchor="end">29 / 37</text>
+<text x="32" y="550.5" font-size="16" font-weight="500" fill="#162d42" text-anchor="start">Basset</text>
+<rect x="270" y="538.5" width="440" height="14" rx="4" fill="#e3ecf1"/><rect x="270" y="538.5" width="339.43" height="14" rx="4" fill="#087e75"/>
+<text x="864" y="550.5" font-size="16" font-weight="500" fill="#345169" text-anchor="end">27 / 35</text>
+<text x="32" y="581.0" font-size="16" font-weight="500" fill="#162d42" text-anchor="start">Irish Wolfhound</text>
+<rect x="270" y="569.0" width="440" height="14" rx="4" fill="#e3ecf1"/><rect x="270" y="569.0" width="337.67" height="14" rx="4" fill="#087e75"/>
+<text x="864" y="581.0" font-size="16" font-weight="500" fill="#345169" text-anchor="end">33 / 43</text>
+<text x="32" y="611.5" font-size="16" font-weight="500" fill="#162d42" text-anchor="start">Shih-Tzu</text>
+<rect x="270" y="599.5" width="440" height="14" rx="4" fill="#e3ecf1"/><rect x="270" y="599.5" width="303.81" height="14" rx="4" fill="#087e75"/>
+<text x="864" y="611.5" font-size="16" font-weight="500" fill="#345169" text-anchor="end">29 / 42</text>
+<text x="32" y="642.0" font-size="16" font-weight="500" fill="#162d42" text-anchor="start">Rhodesian Ridgeback</text>
+<rect x="270" y="630.0" width="440" height="14" rx="4" fill="#e3ecf1"/><rect x="270" y="630.0" width="271.76" height="14" rx="4" fill="#087e75"/>
+<text x="864" y="642.0" font-size="16" font-weight="500" fill="#345169" text-anchor="end">21 / 34</text>
+<text x="32" y="672.5" font-size="16" font-weight="500" fill="#162d42" text-anchor="start">Redbone</text>
+<rect x="270" y="660.5" width="440" height="14" rx="4" fill="#e3ecf1"/><rect x="270" y="660.5" width="257.93" height="14" rx="4" fill="#087e75"/>
+<text x="864" y="672.5" font-size="16" font-weight="500" fill="#345169" text-anchor="end">17 / 29</text>
+<text x="32" y="703.0" font-size="16" font-weight="500" fill="#162d42" text-anchor="start">English Foxhound</text>
+<rect x="270" y="691.0" width="440" height="14" rx="4" fill="#e3ecf1"/><rect x="270" y="691.0" width="255.48" height="14" rx="4" fill="#087e75"/>
+<text x="864" y="703.0" font-size="16" font-weight="500" fill="#345169" text-anchor="end">18 / 31</text>
+<text x="32" y="733.5" font-size="16" font-weight="500" fill="#162d42" text-anchor="start">Walker Hound</text>
+<rect x="270" y="721.5" width="440" height="14" rx="4" fill="#e3ecf1"/><rect x="270" y="721.5" width="29.33" height="14" rx="4" fill="#087e75"/>
+<text x="864" y="733.5" font-size="16" font-weight="500" fill="#345169" text-anchor="end">2 / 30</text>
+</g>
+</svg>
